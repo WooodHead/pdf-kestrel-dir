@@ -15,7 +15,7 @@ test('DocRaptor 5,000 -> 5,001 docs/mo steps cleanly from Max to Bronze', () => 
   assert.equal(at5001.planLabel, 'Bronze')
 })
 
-test('CraftMyPDF 3,000 -> 3,001 docs/mo steps from Plus ($49) to Professional ($99)', () => {
+test('CraftMyPDF 3,000 -> 3,001 docs/mo steps from Plus ($29) to Professional ($99)', () => {
   const item = bySlug['craftmypdf']
   assert.ok(item)
   const at3k = estimateEngine(item, { ...defaultScenario, pdfsPerMonth: 3000, billing: 'monthly' })!

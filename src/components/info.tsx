@@ -73,12 +73,12 @@ export function StaticPolicyPage({ kind }: { kind: 'about' | 'privacy' | 'terms'
         ? [
             'PDF Kestrel 面向需要批量生成发票、对账单、报表和可填表 PDF 的研发与采购团队，提供公开价目核对、总成本试算与客观对比目录。',
             '本站所有价格估算均来自 2026-12-20 公开核对的厂商页面，欧元计价产品按 1.08 美元估算换算。正式采购与合规判断请以厂商书面报价及团队样张检测结果为准。',
-            '厂商支付 $49 认证推广仅用于 48 小时人工审核、认证徽章、永久 dofollow 外链及 30 天明确标注 Sponsored 的推广位，绝不影响成本算式或客观排序。',
+            '厂商支付 $29 认证推广仅用于 48 小时人工审核、认证徽章、永久 dofollow 外链及 30 天明确标注 Sponsored 的推广位，绝不影响成本算式或客观排序。',
           ]
         : [
             'PDF Kestrel is an independent procurement directory for engineering leads, architects, and operations buyers comparing programmatic PDF generation APIs, commercial SDKs, and self-hosted engines.',
             'Every modeled estimate derives from public vendor pricing pages checked on 2026-12-20. Non-USD tiers convert with an explicit 1.08 USD/EUR estimate. Always confirm final pricing on a written vendor quote.',
-            'Paid vendor priority reviews ($49 one-time) cover editorial verification and clearly labeled Sponsored placement only — never rankings or TCO math.',
+            'Paid vendor priority reviews ($29 one-time) cover editorial verification and clearly labeled Sponsored placement only — never rankings or TCO math.',
           ],
     },
     privacy: {
@@ -111,12 +111,12 @@ export function StaticPolicyPage({ kind }: { kind: 'about' | 'privacy' | 'terms'
       title: zh ? '退款政策' : 'Refund Policy',
       body: zh
         ? [
-            '厂商申请 $49 优先审核与推广位如未通过审核，全额原路退回。',
-            '购买 $19 Pro 工作簿后若遇文件无法打开或计算错误，请通过反馈页联系我们排查修复或申请退款。',
+            '厂商申请 $29 优先审核与推广位如未通过审核，全额原路退回。',
+            '购买 $12 Pro 工作簿后若遇文件无法打开或计算错误，请通过反馈页联系我们排查修复或申请退款。',
           ]
         : [
-            'Vendor priority review fees ($49 one-time) are refunded in full if your listing is declined during editorial review.',
-            'If the $19 Pro Workbook fails to download or contains a calculation defect, contact us through the Feedback page for a fix or refund.',
+            'Vendor priority review fees ($29 one-time) are refunded in full if your listing is declined during editorial review.',
+            'If the $12 Pro Workbook fails to download or contains a calculation defect, contact us through the Feedback page for a fix or refund.',
           ],
     },
   }[kind]

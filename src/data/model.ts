@@ -5,8 +5,8 @@ export const siteName = 'PDF Kestrel'
 export const origin = 'https://pdfkestrel.windseed.app'
 export const verified = '2026-12-20'
 export const fee = {
-  pro: 19,
-  featured: 49,
+  pro: 12,
+  featured: 29,
 } as const
 
 export const categories = [
