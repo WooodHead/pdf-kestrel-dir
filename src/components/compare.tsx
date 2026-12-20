@@ -72,7 +72,17 @@ export function ComparePage({ slugs, pair }: { slugs: string[]; pair?: PairItem 
                 </tr>
                 <tr>
                   <td>{dict.detailDeploy}</td>
-                  {chosen.map((e) => <td key={e.slug}>{e.deploy}</td>)}
+                  {chosen.map((e) => (
+                    <td key={e.slug}>
+                      {e.deploy === 'cloud'
+                        ? dict.deployCloud
+                        : e.deploy === 'hybrid'
+                          ? dict.deployHybrid
+                          : e.deploy === 'self_hosted'
+                            ? dict.deploySelf
+                            : dict.deploySdk}
+                    </td>
+                  ))}
                 </tr>
                 <tr>
                   <td>PDF/A</td>

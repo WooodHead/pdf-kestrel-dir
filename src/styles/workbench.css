@@ -55,12 +55,18 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 10px;
 }
 
 .pk-bench-title-row h2 {
   font-size: 15px;
   font-weight: 700;
+  line-height: 1.25;
+}
+
+.pk-bench-title-row .pk-step-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .pk-preset-strip {
@@ -199,12 +205,20 @@
 .pk-proof-head-sub {
   font-size: 13px;
   color: var(--pk-muted);
+  max-width: 44ch;
 }
 
 .pk-proof-actions {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .pk-proof-actions {
+    flex-wrap: wrap;
+  }
 }
 
 .pk-table-scroll {

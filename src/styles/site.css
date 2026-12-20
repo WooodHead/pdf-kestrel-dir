@@ -592,6 +592,16 @@ textarea {
   .pk-header-submit-btn {
     display: none;
   }
+  .pk-header-actions {
+    gap: 5px;
+  }
+  .pk-header-actions .pk-btn {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .pk-brand-name {
+    font-size: 15px;
+  }
   .pk-wrap {
     padding: 0 14px;
   }

@@ -79,6 +79,31 @@ export default {
       return buildMultilingualRobotsTxt(isProd ? origin : url.origin, isProd)
     }
 
+    if (url.pathname === '/llms.txt') {
+      const body = [
+        '# PDF Kestrel',
+        '',
+        '> Independent procurement directory comparing 142 verified PDF generation APIs, commercial PDF SDKs, and self-hosted open-source rendering engines.',
+        '',
+        '## Key Pages',
+        `- Directory & TCO Bench: ${origin}/`,
+        `- Side-by-Side Comparisons (32 pairs): ${origin}/compare`,
+        `- Volume & Licensing Budget Cases (32 scenarios): ${origin}/cases`,
+        `- Deep Guides (EN & ZH): ${origin}/guides`,
+        `- Pricing ($0 free / $19 Pro Workbook / $49 Vendor Priority Review): ${origin}/pricing`,
+        `- Auto-Indexed Open Source Repos: ${origin}/discovered`,
+        `- Sitemap: ${origin}/sitemap.xml`,
+        '',
+        '## Data Note',
+        'Calculated USD estimates derive from public vendor pricing pages checked on 2026-12-20. Non-USD tiers use a 1.08 USD/EUR estimate. Vendor written quotes govern. PDF/A and PDF/UA compliance must be verified on real output files by the buyer QA team.',
+        '',
+      ].join('\n')
+      return new Response(body, {
+        status: 200,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600' },
+      })
+    }
+
     const legacyRedir = buildLegacyLangRedirectResponse(request)
     if (legacyRedir) return legacyRedir
 

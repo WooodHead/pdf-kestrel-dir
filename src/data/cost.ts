@@ -31,7 +31,7 @@ function evalTiers(tiers: Tier[], volume: number, annualDiscount: number, billin
     const nearUpper = volume >= fitting.maxDocs * 0.9 && fitting !== tiers[tiers.length - 1]
     const next = nearUpper ? tiers[tiers.indexOf(fitting) + 1] : null
     const cliff = next
-      ? `Near cap (${fitting.maxDocs.toLocaleString()}); next tier ${next.plan} is $${round2(next.monthlyUsd * mult)}/mo.`
+      ? `Near cap (${fitting.maxDocs.toLocaleString()}); next tier ${next.plan} is $${round2(next.monthlyUsd * mult).toFixed(2)}/mo.`
       : ''
     return { monthly: round2(fitting.monthlyUsd * mult), plan: fitting.plan, cliff }
   }
