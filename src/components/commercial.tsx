@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { Link } from '@tanstack/react-router'
-import { categories, categoryLabels, engines } from '../data/model'
+import { categories, categoryLabels, engines, productId } from '../data/model'
 import { serializeScenario } from '../data/scenario'
 import { localizePath } from '../lib/i18n-prefix-seo'
 import { fmt } from '../lib/i18n'
@@ -8,50 +8,79 @@ import { trackEvent } from '../lib/telemetry'
 import { useStore } from './store'
 import { Icon, SelectWrap } from './ui'
 
-function GoogleSignInButton() {
+function GoogleSignInButton({ secondary = false }: { secondary?: boolean }) {
   const { account, dict } = useStore()
   const startLogin = () => {
     const returnTo = typeof window !== 'undefined' ? window.location.href : 'https://pdfkestrel.windseed.app/account'
     window.location.assign(`${account.windseedOrigin}/api/account/google/start?returnTo=${encodeURIComponent(returnTo)}`)
   }
   return (
-    <button type="button" className="pk-btn pk-btn-primary" onClick={startLogin}>
+    <button type="button" className={secondary ? 'pk-btn' : 'pk-btn pk-btn-primary'} onClick={startLogin}>
       <Icon name="user-line" size={15} />
       <span>{dict.signInGoogle}</span>
     </button>
   )
 }
 
-async function startCheckout(planSlug: 'pro' | 'featured', submissionId?: string) {
+// 免前置登录直接跳转主站结账接口，按套餐自动附带优惠码（WELCOME25 / FOUNDER30）
+async function startCheckout(
+  planSlug: 'pro' | 'featured',
+  windseedOrigin: string,
+  submissionId?: string,
+  onAlreadyOwned?: () => Promise<void>,
+) {
   trackEvent('checkout_started', planSlug)
-  const res = await fetch('/api/account/checkout', {
+  const origin = (windseedOrigin || 'https://windseed.app').replace(/\/$/, '')
+  const discountCode = planSlug === 'featured' ? 'FOUNDER30' : 'WELCOME25'
+  const res = await fetch(`${origin}/api/account/guest-checkout`, {
     method: 'POST',
     credentials: 'include',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(submissionId ? { planSlug, submissionId } : { planSlug }),
+    body: JSON.stringify({
+      productId,
+      planSlug,
+      ...(submissionId ? { referenceId: submissionId } : {}),
+      discountCode,
+      source: `${productId}-${planSlug}`,
+    }),
   })
-  const data = (await res.json().catch(() => ({}))) as { ok?: boolean; url?: string; checkoutUrl?: string; error?: string }
+  const data = (await res.json().catch(() => ({}))) as {
+    ok?: boolean
+    url?: string
+    checkoutUrl?: string
+    alreadyOwned?: boolean
+    error?: string
+  }
+  if (data.alreadyOwned) {
+    if (onAlreadyOwned) await onAlreadyOwned()
+    return null
+  }
   const target = data.checkoutUrl || data.url
   if (res.ok && target) {
-    window.location.assign(target)
-    return null
+    try {
+      const host = new URL(target).hostname.toLowerCase()
+      if (host === 'dodopayments.com' || host.endsWith('.dodopayments.com')) {
+        window.location.assign(target)
+        return null
+      }
+    } catch {
+      // 忽略异常结账地址
+    }
   }
   return data.error || 'Checkout unavailable right now.'
 }
 
 export function PricingPage() {
-  const { locale, dict, account } = useStore()
+  const { locale, dict, account, refreshAccount } = useStore()
+  const zh = locale === 'zh' || locale === 'zh-tw'
   const [msg, setMsg] = useState('')
   const [busy, setBusy] = useState(false)
 
+  // 直接进入结账，不再要求先登录 Google
   const handlePro = async () => {
-    if (!account.loggedIn) {
-      window.location.assign(`${account.windseedOrigin}/api/account/google/start?returnTo=${encodeURIComponent(window.location.href)}`)
-      return
-    }
     setBusy(true)
     setMsg('')
-    const err = await startCheckout('pro')
+    const err = await startCheckout('pro', account.windseedOrigin, undefined, refreshAccount)
     if (err) setMsg(err)
     setBusy(false)
   }
@@ -100,7 +129,7 @@ export function PricingPage() {
               </Link>
             ) : (
               <button type="button" className="pk-btn pk-btn-primary" style={{ width: '100%' }} disabled={busy} onClick={handlePro}>
-                <span>{account.loggedIn ? dict.planProCta : dict.signInGoogle}</span>
+                <span>{dict.planProCta}</span>
               </button>
             )}
           </div>
@@ -120,18 +149,39 @@ export function PricingPage() {
           </div>
         </div>
       </div>
+
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
+      {!account.loggedIn && (
+        <div className="pk-row-actions" style={{ marginTop: 24, alignItems: 'center', gap: 12 }}>
+          <span className="pk-rail-sub" style={{ margin: 0 }}>
+            {zh ? '已有 Pro？使用 Google 登录恢复权限。' : 'Already own Pro? Sign in to restore access.'}
+          </span>
+          <GoogleSignInButton secondary />
+        </div>
+      )}
     </div>
   )
 }
 
 export function ExportPage() {
-  const { locale, dict, scenario, replaceScenario, account, presets, refreshPresets } = useStore()
+  const { locale, dict, scenario, replaceScenario, account, refreshAccount, presets, refreshPresets } = useStore()
   const zh = locale === 'zh' || locale === 'zh-tw'
   const qs = serializeScenario(scenario).toString()
   const suffix = `lang=${zh ? 'zh' : 'en'}${qs ? `&${qs}` : ''}`
   const unlocked = account.loggedIn && (account.active || account.featuredActive)
   const [presetName, setPresetName] = useState('')
   const [note, setNote] = useState('')
+  const [checkoutBusy, setCheckoutBusy] = useState(false)
+  const [checkoutErr, setCheckoutErr] = useState('')
+
+  // 导出页未解锁时可直接发起结账，不强迫先登录
+  const handlePro = async () => {
+    setCheckoutBusy(true)
+    setCheckoutErr('')
+    const err = await startCheckout('pro', account.windseedOrigin, undefined, refreshAccount)
+    if (err) setCheckoutErr(err)
+    setCheckoutBusy(false)
+  }
 
   const savePreset = async (e: FormEvent) => {
     e.preventDefault()
@@ -203,14 +253,12 @@ export function ExportPage() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <p className="pk-status-note">{dict.exportLockedNote}</p>
               <div className="pk-row-actions">
-                {!account.loggedIn ? (
-                  <GoogleSignInButton />
-                ) : (
-                  <Link to={localizePath('/pricing', locale)} className="pk-btn pk-btn-primary">
-                    <span>{dict.planProCta}</span>
-                  </Link>
-                )}
+                <button type="button" className="pk-btn pk-btn-primary" disabled={checkoutBusy} onClick={handlePro}>
+                  <span>{dict.planProCta}</span>
+                </button>
+                {!account.loggedIn && <GoogleSignInButton secondary />}
               </div>
+              {checkoutErr && <p className="pk-error-note">{checkoutErr}</p>}
             </div>
           )}
         </div>
@@ -262,7 +310,7 @@ export function ExportPage() {
 }
 
 export function SubmitPage() {
-  const { locale, dict, account } = useStore()
+  const { locale, dict, account, refreshAccount } = useStore()
   const zh = locale === 'zh' || locale === 'zh-tw'
   const [name, setName] = useState('')
   const [website, setWebsite] = useState('https://')
@@ -294,7 +342,7 @@ export function SubmitPage() {
     }
     trackEvent('vendor_submitted', tier)
     if (tier === 'featured') {
-      const err = await startCheckout('featured', data.id)
+      const err = await startCheckout('featured', account.windseedOrigin, data.id, refreshAccount)
       if (err) setErrMsg(err)
     } else {
       setStatusMsg('Submitted to the editorial review queue.')
