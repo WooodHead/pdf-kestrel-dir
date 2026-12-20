@@ -1,0 +1,97 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "name": "pdf-kestrel-dir",
+  "vars": {
+    "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+    "SITE_STAGE": "local",
+    "INDEXNOW_KEY": "985ade76f0773f462a304e2f6ced80c3"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pdf-kestrel-dir-db-dev",
+      "database_id": "297bc8f5-4c57-4e21-931e-8e07c637ef3b"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app-dev"
+    }
+  ],
+  "env": {
+    "prod": {
+      "name": "pdf-kestrel-dir",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "SITE_STAGE": "prod",
+        "INDEXNOW_KEY": "985ade76f0773f462a304e2f6ced80c3"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pdf-kestrel-dir-db",
+          "database_id": "1653f87e-ba31-4c10-b1b6-000c75a6c8a6"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "pdfkestrel.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "17 4 * * *"
+        ]
+      }
+    },
+    "dev": {
+      "name": "pdf-kestrel-dir-dev",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "SITE_STAGE": "dev",
+        "INDEXNOW_KEY": "985ade76f0773f462a304e2f6ced80c3"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pdf-kestrel-dir-db-dev",
+          "database_id": "297bc8f5-4c57-4e21-931e-8e07c637ef3b"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "pdfkestrel-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ]
+    }
+  }
+}

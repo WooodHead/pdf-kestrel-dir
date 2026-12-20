@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: true
+  core-js: false
+minimumReleaseAgeExclude:
+  - '@babel/helper-string-parser@7.29.20'
+  - '@babel/helper-validator-identifier@7.29.20'
+  - '@babel/helpers@7.29.20'

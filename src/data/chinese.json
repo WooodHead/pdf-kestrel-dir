@@ -1,0 +1,570 @@
+{
+  "api2pdf": {
+    "summary": "API2PDF 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docraptor": {
+    "summary": "DocRaptor 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 PrinceXML 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "doppio": {
+    "summary": "Doppio 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfbolt": {
+    "summary": "PDFBolt 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfcrowd": {
+    "summary": "Pdfcrowd 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfshift": {
+    "summary": "PDFShift 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "polydoc": {
+    "summary": "PolyDoc 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docamatic": {
+    "summary": "Docamatic 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "html2pdf-app": {
+    "summary": "HTML2PDF.app 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "hybiscus": {
+    "summary": "Hybiscus 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfendpoint": {
+    "summary": "PDFEndpoint 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdflayer": {
+    "summary": "pdflayer 属于托管云服务的HTML/CSS 转 PDF 云端接口，采用 WebKit 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "apitemplate": {
+    "summary": "APITemplate.io 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "bannx": {
+    "summary": "Bannx 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "craftmypdf": {
+    "summary": "CraftMyPDF 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docugenerate": {
+    "summary": "DocuGenerate 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "documint": {
+    "summary": "Documint 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdf-api-io": {
+    "summary": "PDF-API.io 属于托管云服务的可视化模板 PDF 生成接口，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdf-generator-api": {
+    "summary": "PDF Generator API 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfmonkey": {
+    "summary": "PDFMonkey 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfnoodle": {
+    "summary": "pdfNoodle 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "plumapdf": {
+    "summary": "PlumaPDF 属于托管云服务的可视化模板 PDF 生成接口，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "templatefox": {
+    "summary": "TemplateFox 属于托管云服务的可视化模板 PDF 生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "hybiscus-templates": {
+    "summary": "Documentero 属于托管云服务的可视化模板 PDF 生成接口，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "adobe-pdf-services": {
+    "summary": "Adobe PDF Services 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "carbone": {
+    "summary": "Carbone 属于云端或私有部署的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docsautomator": {
+    "summary": "DocsAutomator 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "mailmergeonline": {
+    "summary": "MailMergeOnline 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pritset": {
+    "summary": "Pritset 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "conga-composer": {
+    "summary": "Conga Composer 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docmosis": {
+    "summary": "Docmosis 属于云端或私有部署的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docxtemplater": {
+    "summary": "docxtemplater 属于本地嵌入 SDK的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "formstack-documents": {
+    "summary": "Formstack Documents 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "hotdocs": {
+    "summary": "Mitratech HotDocs 属于云端或私有部署的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pandadoc-docgen": {
+    "summary": "PandaDoc 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "portant": {
+    "summary": "Portant 属于托管云服务的Word / Office 模板批量合成引擎，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "apryse": {
+    "summary": "Apryse (PDFTron) 属于云端或私有部署的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "aspose-pdf": {
+    "summary": "Aspose.PDF 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "dynamicpdf": {
+    "summary": "DynamicPDF 属于云端或私有部署的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "ironpdf": {
+    "summary": "IronPDF 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "itext": {
+    "summary": "iText Core 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "nutrient": {
+    "summary": "Nutrient (PSPDFKit) 属于云端或私有部署的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfreactor": {
+    "summary": "PDFreactor 属于自托管服务器的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "princexml": {
+    "summary": "PrinceXML 属于自托管服务器的商用 PDF SDK 与服务器授权引擎，采用 PrinceXML 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "questpdf": {
+    "summary": "QuestPDF 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "antenna-house": {
+    "summary": "Antenna House Formatter 属于自托管服务器的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "e-iceblue-spire": {
+    "summary": "Spire.PDF 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "foxit-sdk": {
+    "summary": "Foxit PDF SDK 属于本地嵌入 SDK的商用 PDF SDK 与服务器授权引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "gotenberg": {
+    "summary": "Gotenberg 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "playwright": {
+    "summary": "Playwright 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "puppeteer": {
+    "summary": "Puppeteer 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "weasyprint": {
+    "summary": "WeasyPrint 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 CSS Paged Media 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "athena-pdf": {
+    "summary": "AthenaPDF 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "browserbase": {
+    "summary": "Browserbase 属于托管云服务的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "browserless": {
+    "summary": "Browserless 属于云端或私有部署的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "chromedp": {
+    "summary": "chromedp 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "lightpanda": {
+    "summary": "Lightpanda 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "mupdf": {
+    "summary": "MuPDF 属于本地嵌入 SDK的无头浏览器与容器化渲染引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pagedjs": {
+    "summary": "Paged.js 属于自托管服务器的无头浏览器与容器化渲染引擎，采用 CSS Paged Media 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "steel-dev": {
+    "summary": "Steel 属于云端或私有部署的无头浏览器与容器化渲染引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "advicement": {
+    "summary": "Advicement 属于托管云服务的代码排版与 Typst / LaTeX 生成库，采用 LaTeX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "overleaf": {
+    "summary": "Overleaf 属于云端或私有部署的代码排版与 Typst / LaTeX 生成库，采用 LaTeX 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdf-lib": {
+    "summary": "pdf-lib 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfmake": {
+    "summary": "pdfmake 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "react-pdf": {
+    "summary": "React-PDF 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "typst": {
+    "summary": "Typst 属于云端或私有部署的代码排版与 Typst / LaTeX 生成库，采用 Typst 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "apache-fop": {
+    "summary": "Apache FOP 属于自托管服务器的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "borb": {
+    "summary": "borb 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "fpdf2": {
+    "summary": "fpdf2 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "jspdf": {
+    "summary": "jsPDF 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "openhtmltopdf": {
+    "summary": "OpenHTMLtoPDF 属于本地嵌入 SDK的代码排版与 Typst / LaTeX 生成库，采用 CSS Paged Media 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pandoc": {
+    "summary": "Pandoc 属于自托管服务器的代码排版与 Typst / LaTeX 生成库，采用 LaTeX 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "anvil": {
+    "summary": "Anvil 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "docspring": {
+    "summary": "DocSpring 属于云端或私有部署的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "documenso": {
+    "summary": "Documenso 属于云端或私有部署的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdf-co": {
+    "summary": "PDF.co 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "boldsign": {
+    "summary": "BoldSign 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "dropbox-sign": {
+    "summary": "Dropbox Sign API 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "fillfaster": {
+    "summary": "FillFaster 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "joyfill": {
+    "summary": "Joyfill 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "opensign": {
+    "summary": "OpenSign 属于云端或私有部署的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdffiller": {
+    "summary": "pdfFiller API 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdftron-forms": {
+    "summary": "Formstack Sign 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "signwell": {
+    "summary": "SignWell 属于托管云服务的可填表 PDF 与 AcroForm 自动填充接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "makespdf": {
+    "summary": "makesPDF 属于托管云服务的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdfbox": {
+    "summary": "Apache PDFBox 属于本地嵌入 SDK的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "qpdf": {
+    "summary": "QPDF 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "verapdf": {
+    "summary": "veraPDF 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "axes4": {
+    "summary": "axes4 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "callas-pdftoolbox": {
+    "summary": "callas pdfToolbox 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "commonlook": {
+    "summary": "CommonLook 属于云端或私有部署的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "foxit-pdf-compressor": {
+    "summary": "Foxit Accessibility 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "gdpicture": {
+    "summary": "GdPicture.NET 属于本地嵌入 SDK的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "ghostscript": {
+    "summary": "Ghostscript 属于自托管服务器的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pdf-tools": {
+    "summary": "PDF Tools AG 属于本地嵌入 SDK的PDF/UA 无障碍与 PDF/A 长期归档工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "cloudconvert": {
+    "summary": "CloudConvert 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "convertapi": {
+    "summary": "ConvertAPI 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "onlyoffice-docs": {
+    "summary": "ONLYOFFICE Docs 属于云端或私有部署的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "aspose-words-cloud": {
+    "summary": "Aspose.Words Cloud 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "collabora-online": {
+    "summary": "Collabora Online 属于自托管服务器的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "convertio": {
+    "summary": "Convertio API 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "gotenberg-libre": {
+    "summary": "LibreOffice Headless 属于自托管服务器的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "ilovepdf-api": {
+    "summary": "iLovePDF API 属于托管云服务的多格式文档转换接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "muhimbi": {
+    "summary": "Muhimbi 属于云端或私有部署的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "nutrient-dws": {
+    "summary": "Nutrient DWS API 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "smallpdf": {
+    "summary": "Smallpdf 属于托管云服务的多格式文档转换接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "zamzar": {
+    "summary": "Zamzar API 属于托管云服务的多格式文档转换接口，采用 Office / DOCX 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "jsreport": {
+    "summary": "jsreport 属于云端或私有部署的分页商业报表与打印引擎，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "activereports": {
+    "summary": "MESCIUS ActiveReports 属于本地嵌入 SDK的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "birt": {
+    "summary": "Eclipse BIRT 属于自托管服务器的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "bold-reports": {
+    "summary": "Bold Reports 属于云端或私有部署的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "fastreport": {
+    "summary": "FastReport 属于本地嵌入 SDK的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "jasperreports": {
+    "summary": "Jaspersoft Reports 属于云端或私有部署的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "metabase-reports": {
+    "summary": "Metabase 属于云端或私有部署的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "pentaho-reporting": {
+    "summary": "Pentaho Reporting 属于云端或私有部署的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "stimulsoft": {
+    "summary": "Stimulsoft Reports 属于本地嵌入 SDK的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "telerik-reporting": {
+    "summary": "Telerik Reporting 属于本地嵌入 SDK的分页商业报表与打印引擎，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "windward-studios": {
+    "summary": "Windward (Apryse Fluent) 属于云端或私有部署的分页商业报表与打印引擎，采用 Office / DOCX 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、PDF/UA 无障碍标记、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "bannerbear": {
+    "summary": "Bannerbear 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "placid": {
+    "summary": "Placid 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "screenshotone": {
+    "summary": "ScreenshotOne 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "urlbox": {
+    "summary": "Urlbox 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "abyssale": {
+    "summary": "Abyssale 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "dynapictures": {
+    "summary": "DynaPictures 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "htmlcsstoimage": {
+    "summary": "HTML/CSS to Image 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "imgix": {
+    "summary": "imgix 属于托管云服务的程序化图片与视觉文档生成接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "microlink": {
+    "summary": "Microlink 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "renderform": {
+    "summary": "RenderForm 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "robolly": {
+    "summary": "Robolly 属于托管云服务的程序化图片与视觉文档生成接口，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "satori": {
+    "summary": "Vercel Satori 属于本地嵌入 SDK的程序化图片与视觉文档生成接口，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invoice-ninja": {
+    "summary": "Invoice Ninja 属于云端或私有部署的发票、回单与电子账单生成工具，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "stripe-invoicing": {
+    "summary": "Stripe Invoicing 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "chargebee-invoices": {
+    "summary": "Chargebee 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "crater": {
+    "summary": "Crater Invoice 属于自托管服务器的发票、回单与电子账单生成工具，采用 Chromium 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "factur-x": {
+    "summary": "Factur-X / ZUGFeRD 属于自托管服务器的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invofox": {
+    "summary": "Invofox 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invoiced": {
+    "summary": "Invoiced 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invoicedeck": {
+    "summary": "InvoiceDeck 属于托管云服务的发票、回单与电子账单生成工具，采用 Chromium 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invoicehome": {
+    "summary": "Invoice Home 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "invoiceplane": {
+    "summary": "InvoicePlane 属于自托管服务器的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持开源代码。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "storecove": {
+    "summary": "Storecove 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持PDF/A 归档、SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  },
+  "zoho-invoice": {
+    "summary": "Zoho Invoice 属于托管云服务的发票、回单与电子账单生成工具，采用 native PDF core 渲染方式。",
+    "note": "公开资料标注支持SOC 2 安全选项。最终单价、超额费用与页数上限以厂商官网最新报价为准。"
+  }
+}

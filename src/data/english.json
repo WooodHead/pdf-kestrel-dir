@@ -1,0 +1,570 @@
+{
+  "api2pdf": {
+    "summary": "Generate PDFs from HTML, URLs, Markdown and Office files, merge and watermark PDFs, and create barcodes with one serverless REST API. $1/month, pay as you go.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docraptor": {
+    "summary": "Free and powerful HTML to PDF converter with CSS Paged Media support. SOC2 and HIPAA compliant with guaranteed uptime.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "doppio": {
+    "summary": "Generate PDFs and screenshots from HTML without running Puppeteer. Managed Chromium, direct S3 upload, webhooks, templates, and EU-hosted infrastructure.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfbolt": {
+    "summary": "PDF generator API: turn HTML, URLs or templates into PDFs with one call. SDKs for Node.js, Python and PHP, n8n and MCP, EU hosting. 50 free PDFs a month.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfcrowd": {
+    "summary": "Convert URLs, web pages, and HTML to PDF. Use PDFCrowd via API, Zapier, Make, WordPress, WebSave, or free online tools. Trusted since 2009.",
+    "note": "Supports PDF/A archival. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfshift": {
+    "summary": "Send a URL or raw HTML to one API endpoint and get a PDF back, rendered in Chromium. Start with 50 free credits a month, no credit card needed.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "polydoc": {
+    "summary": "EU-hosted HTML to PDF and screenshot API. Chromium rendering, best-effort PDF/A and PDF/UA output with optional veraPDF verification, templates and webhooks.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docamatic": {
+    "summary": "Easily generate high quality PDF documents from HTML or templates. Fast, scalable and privacy focused PDF generation API.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "html2pdf-app": {
+    "summary": "Convert any URL or HTML to PDF with one API call, rendered in Chromium. Use it from your code or your automation workflows. Start with a free plan.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "hybiscus": {
+    "summary": "Generate stunning PDFs with zero design experience, using our simple JSON API. Automate your workflows using our JSON to PDF generator API.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfendpoint": {
+    "summary": "Free, Fast and Easy to setup HTML to PDF API for converting URL and HTML to pixel perfect PDFs. Sample implementations in Node.js, Python, C#, Java, etc.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdflayer": {
+    "summary": "Free, powerful HTML to PDF API supporting both URL and raw HTML conversion. Unlimited document size, lightning-fast and compatible PHP, Python, Ruby, etc.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "apitemplate": {
+    "summary": "Auto-Generate PDFs and Images from Reusable Templates with Our Powerful API.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "bannx": {
+    "summary": "Bannx is a managed cloud visual template pdf api powered by Chromium.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "craftmypdf": {
+    "summary": "Design a PDF template once, then auto-generate documents and images at scale with Zapier, Make, n8n, Bubble or our REST API. Free plan, no credit card.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docugenerate": {
+    "summary": "Generate high-quality PDF documents from Word templates and JSON or Excel data, using the web app, no-code integrations or the API · Start Generating for Free.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "documint": {
+    "summary": "Documint turns your data into polished PDFs automatically. Connect Airtable, Zapier, Make, or any API, design a template once, and generate documents at scale.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdf-api-io": {
+    "summary": "Instant PDF creation with PDF-API.io's Automation API. Design custom PDF templates with texts, images, tables, and more using our intuitive drag-and-drop editor. Experience ef.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdf-generator-api": {
+    "summary": "PDF generator API that turns your data into PDFs. Build templates with AI or a visual editor, embed the editor in your app, and try it free for 14 days.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfmonkey": {
+    "summary": "PDFMonkey is a managed cloud visual template pdf api powered by Chromium.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfnoodle": {
+    "summary": "Skip the Figma-to-HTML-to-PDF nightmare. Design templates with AI, tweak visually or in code, then generate invoices, reports, and contracts that look professional.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "plumapdf": {
+    "summary": "Turn any PDF into a reusable template. Fill it out in a simple form, create hundreds from a spreadsheet, send it for e-signature — or automate it with a REST API. Hosted in th.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "templatefox": {
+    "summary": "Design templates visually, generate PDFs and images at scale via API or no-code. Free generators for invoices, certificates, and labels. SDKs for 7 languages.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "hybiscus-templates": {
+    "summary": "Build reusable templates with AI or upload a DOCX or XLSX file. Generate Word, PDF and Excel documents from forms, app integrations, spreadsheets or the API.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "adobe-pdf-services": {
+    "summary": "Transform how your apps handle documents with Adobe Acrobat Services APIs—create, convert, extract into JSON, tag for accessibility, seal, and embed PDFs using powerful tools.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "carbone": {
+    "summary": "Easily integrate the generation of PDF, DOCX, XLS, XLSX, ODT, PPTX, ODS, CSV and XML reports and documents into your applications, using data from your existing JSON APIs. The.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docsautomator": {
+    "summary": "The system for business documents that must be right. Made from your own Google Docs, Word or PDF template and your data, signed or accepted when it needs a yes, and filed bac.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "mailmergeonline": {
+    "summary": "Online PDF mail merge: combine a PDF template with an Excel or CSV spreadsheet and get one personalised PDF per row — all in your browser, nothing uploaded.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pritset": {
+    "summary": "Generate PDFs from Word templates and JSON via REST API. Automate invoices, reports and contracts. $0.003 per successful PDF. Start with $15 free credit.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "conga-composer": {
+    "summary": "Conga Composer is a managed cloud docx & office mail-merge engine powered by Office / DOCX.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docmosis": {
+    "summary": "API-first, template-based document generation. Faster document changes, simple integration and reliability at scale. Managed SaaS or self-hosted.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docxtemplater": {
+    "summary": "docxtemplater is a embedded SDK library docx & office mail-merge engine powered by Office / DOCX.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "formstack-documents": {
+    "summary": "Automate document creation with Formstack’s document generation software. Generate PDFs, contracts, and reports from your data—no manual work required.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "hotdocs": {
+    "summary": "90% faster document creation, trusted for 30+ years. HotDocs automates legal and enterprise documents at any volume.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pandadoc-docgen": {
+    "summary": "PandaDoc is a managed cloud docx & office mail-merge engine powered by Office / DOCX.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "portant": {
+    "summary": "The #1 HubSpot app for sales docs. Create quotes, proposals, contracts, and eSignatures from your own templates. Trusted by 40,000+ teams.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "apryse": {
+    "summary": "Integrate document processing capabilities into any software applications. Generate, convert, view, edit, and sign pdf and documents easily.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "aspose-pdf": {
+    "summary": "Aspose.PDF is a embedded SDK library commercial pdf sdk / server engine powered by native PDF core.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "dynamicpdf": {
+    "summary": "DynamicPDF PDF SDKs, DynamicPDF REST API and DynamicPDF Flow for creating, converting, rendering and delivering production documents.",
+    "note": "Supports PDF/A archival. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "ironpdf": {
+    "summary": "IronPDF is the C# PDF Library to generate, edit, and sign PDFs in .NET 10, 9, 8, 7, 6, Standard, Core, and Framework.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "itext": {
+    "summary": "The leading Java and C# PDF Library SDK. A programmable Java and .NET PDF SDK library to create, manipulate and edit PDF documents. Convert Html files to pdf, Debug pdf files.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "nutrient": {
+    "summary": "Embed PDF and Office viewing, editing, redaction, signing, and AI extraction in apps and agents — client-side, self-hosted, or API. Formerly PSPDFKit.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfreactor": {
+    "summary": "HTML to PDF, trusted by enterprises for 20 years. PDF/A, accessible PDF/UA and print-ready PDF from HTML and CSS. As a Cloud API or on-premise.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "princexml": {
+    "summary": "PrinceXML is a self-hosted server commercial pdf sdk / server engine powered by PrinceXML.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "questpdf": {
+    "summary": "Generate and edit PDF documents in your C# applications using the QuestPDF library and its C# Fluent API. Build invoices, reports and data exports with ease.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "antenna-house": {
+    "summary": "A leader in XML/HTML to PDF document formatting with options to style content with XSL-FO or CSS. Supports over 70 languages, MathML, SVG, CGM & more!.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "e-iceblue-spire": {
+    "summary": "Spire.PDF is a embedded SDK library commercial pdf sdk / server engine powered by native PDF core.",
+    "note": "Supports PDF/A archival. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "foxit-sdk": {
+    "summary": "Explore Foxit PDF libraries, SDKs, APIs, documentation, and developer tools to build document solutions across web, mobile, and desktop platforms.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "gotenberg": {
+    "summary": "Converts web pages and office documents to PDF, then remediates, signs and delivers them. Validates any PDF against PDF/A, PDF/UA and Factur-X.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "playwright": {
+    "summary": "Playwright is a self-hosted server headless browser / container renderer powered by Chromium.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "puppeteer": {
+    "summary": "Puppeteer is a self-hosted server headless browser / container renderer powered by Chromium.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "weasyprint": {
+    "summary": "WeasyPrint, The Awesome Document Factory. Transform HTML and CSS into PDF documents.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "athena-pdf": {
+    "summary": "Drop-in replacement for wkhtmltopdf built on Go, Electron and Docker - arachnys/athenapdf.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "browserbase": {
+    "summary": "Give your agents access to the whole web.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "browserless": {
+    "summary": "Give AI agents a cloud browser that won't crash or get blocked. Connect over MCP, Puppeteer, or Playwright with stealth and Authenticated Profiles built in.",
+    "note": "Supports SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "chromedp": {
+    "summary": "Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver. - chromedp/chromedp.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "lightpanda": {
+    "summary": "The AI-native web browser built from scratch for machines. Not a fork. Not a patch. Fast, scalable web automation with a minimal memory footprint. 10x faster, 10x less RAM, an.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "mupdf": {
+    "summary": "MuPDF is a embedded SDK library headless browser / container renderer powered by native PDF core.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pagedjs": {
+    "summary": "Paged.js is a self-hosted server headless browser / container renderer powered by CSS Paged Media.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "steel-dev": {
+    "summary": "Steel is an open-source browser infrastructure platform that runs real browsers in the cloud for AI agents. Developers start each browser with one API call.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "advicement": {
+    "summary": "Dynamic PDF generation made easy with JSON to PDF API and Excel Add-In. Write your templates in LaTeX and effortlessly create PDFs with dynamic data, tables and charts.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "overleaf": {
+    "summary": "An online LaTeX editor that’s easy to use. No installation, real-time collaboration, version control, hundreds of LaTeX templates, and more.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdf-lib": {
+    "summary": "pdf-lib is a embedded SDK library programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfmake": {
+    "summary": "pdfmake is a embedded SDK library programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "react-pdf": {
+    "summary": "React renderer for creating PDF files on the browser and server.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "typst": {
+    "summary": "Typst is the new foundation for documents. Sign up now and experience limitless power to write, create, and automate anything that you can fit on a page.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "apache-fop": {
+    "summary": "Apache FOP is a self-hosted server programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "borb": {
+    "summary": "borb is a embedded SDK library programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "fpdf2": {
+    "summary": "fpdf2 is a embedded SDK library programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "jspdf": {
+    "summary": "jsPDF is a embedded SDK library programmatic code & typesetting library powered by native PDF core.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "openhtmltopdf": {
+    "summary": "An HTML to PDF library for the JVM. Based on Flying Saucer and Apache PDF-BOX 2. With SVG image support. Now also with accessible PDF support (WCAG, Section 508, PDF/UA)! - da.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pandoc": {
+    "summary": "Pandoc is a self-hosted server programmatic code & typesetting library powered by LaTeX.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "anvil": {
+    "summary": "Anvil is the document infrastructure for AI agents – collect data, fill and sign PDFs over API. Now agents can do real work, in the real world.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "docspring": {
+    "summary": "Turn PDF forms, Word documents, page designs, and HTML templates into an API. Send JSON from your app and get back a filled PDF or Word file.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "documenso": {
+    "summary": "Sign everywhere with Documenso. Build workflows, create templates, and integrate seamlessly with tools you love—modern, secure, and customizable for any scale.",
+    "note": "Supports SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdf-co": {
+    "summary": "PDF.co Web API for extracting, editing, converting, merging, and splitting PDF documents. Save time with our powerful tools.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "boldsign": {
+    "summary": "Sign contracts securely with BoldSign! Send, track, and embed workflows easily. Power it up with our API, try it free today!.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "dropbox-sign": {
+    "summary": "Dropbox Sign's eSignature API gives you a Quickstart Guide, SDKs, and super clean documentation to get you up and signing in no time. SOC2 and HIPAA compliant esignatures.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "fillfaster": {
+    "summary": "Turn PDFs into fillable online forms with e-signatures. Automate via API, MCP for AI agents, Make and monday.com. SOC 2 and ISO 27001 certified. Start free.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "joyfill": {
+    "summary": "Fire inspection software for fire protection contractors. Build, fill and manage your forms, sites, and jobs in one place, from any mobile or tablet device.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "opensign": {
+    "summary": "Discover OpenSign™, the leading open-source DocuSign alternative for secure & reliable PDF document signing. Our platform offers state-of-the-art encryption, a user-friendly i.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdffiller": {
+    "summary": "Edit, create, and manage PDFs online with pdfFiller. Streamline workflows with seamless eSignatures, unlimited cloud storage, and extensive form libraries.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdftron-forms": {
+    "summary": "Use Formstack Sign’s e-signature software to collect legally binding digital signatures, send documents for signature, and automate approval workflows.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "signwell": {
+    "summary": "Get your documents signed 40% faster with zero-setup electronic signatures. SignWell helps you cut turnaround time and makes it easy for everyone to electronically sign your d.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "makespdf": {
+    "summary": "PDF generation API: turn PDF templates and Markdown into accessible PDF/UA and PDF/A documents in about a second.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdfbox": {
+    "summary": "The Apache PDFBox™ library is an open source Java tool for working with PDF documents. This project allows creation of new PDF documents, manipulation of existing documents an.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "qpdf": {
+    "summary": "QPDF is a self-hosted server pdf/ua accessibility & pdf/a archive tool powered by native PDF core.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "verapdf": {
+    "summary": "The veraPDF project, definitive, open source PDF/A validation.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "axes4": {
+    "summary": "axes4: Make documents accessible with just a few clicks. ✓ Customised software solutions ✓ Reliable service.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "callas-pdftoolbox": {
+    "summary": "callas software simplifies PDF workflows with tools for preflight, correction, automation, archiving, accessibility and OEM integration.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "commonlook": {
+    "summary": "CommonLook is a cloud or self-hosted pdf/ua accessibility & pdf/a archive tool powered by native PDF core.",
+    "note": "Supports PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "foxit-pdf-compressor": {
+    "summary": "Edit PDFs online, on desktop, or on mobile with Foxit PDF Editor, the AI-powered PDF editing solution. Save 44% vs. Adobe Acrobat. Try it free.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "gdpicture": {
+    "summary": "Use GdPicture.NET’s imaging SDK to capture, optimize, display, annotate, secure, sign, clean up, and edit PDFs and documents from any application.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "ghostscript": {
+    "summary": "Ghostscript is the #1 PDL conversion, compression and interpreter tool available, offering native rendering of PDF, PostScript, PCL, XPS, raster and vector files, as well as A.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pdf-tools": {
+    "summary": "Integrate robust SDKs and on-premise services for PDF and document processing. Convert, view, secure, optimize, and automate with enterprise-grade reliability.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "cloudconvert": {
+    "summary": "File converter service - more than 200 different audio, video, document, ebook, archive, image, spreadsheet and presentation formats supported.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "convertapi": {
+    "summary": "Add high performance files and documents conversion to your website, web, or desktop application.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "onlyoffice-docs": {
+    "summary": "ONLYOFFICE Docs is a cloud or self-hosted multi-format document conversion service powered by Office / DOCX.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "aspose-words-cloud": {
+    "summary": "Aspose.Words Cloud offers a range of SDKs in different programming languages that simplify access to Aspose.Words REST API.",
+    "note": "Supports PDF/A archival. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "collabora-online": {
+    "summary": "Collabora Online is a self-hosted server multi-format document conversion service powered by Office / DOCX.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "convertio": {
+    "summary": "Concebemos a nossa API para ser acessível para o criador com excelente documentação, exemplos claros de código e uma equipa de apoio inteiramente composta por criadores.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "gotenberg-libre": {
+    "summary": "LibreOffice Headless is a self-hosted server multi-format document conversion service powered by Office / DOCX.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "ilovepdf-api": {
+    "summary": "Add PDF, image and e-signature processing to your app with iLoveAPI’s REST API. Convert, compress, merge and edit files with libraries for PHP, Node.js & more.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "muhimbi": {
+    "summary": "Embed document generation, editing, signing, OCR, and automation into SharePoint, Power Automate, and Salesforce — no plugins, no code, no compromises.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "nutrient-dws": {
+    "summary": "Build your application faster with 25+ PDF API tools. Reduce development time by dropping in prebuilt PDF features: PDF generation, conversion, editing, more.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "smallpdf": {
+    "summary": "Smallpdf - the platform that makes it super easy to convert and edit all your PDF files. Solving all your PDF problems in one place - and yes, free.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "zamzar": {
+    "summary": "Need an API to convert files from your application? Use Zamzar - 100s of formats supported - Documents, Videos, Images, Audio, CAD, eBooks and more.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "jsreport": {
+    "summary": "jsreport is a cloud or self-hosted paginated bi & business report engine powered by Chromium.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "activereports": {
+    "summary": "Leading C# .NET reporting tools. Powerful .NET report engine, designer, and viewer components for ASP.NET MVC, Blazor, Angular, WinForms, WPF, and more.",
+    "note": "Supports PDF/A archival. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "birt": {
+    "summary": "BIRT Home Page, Eclipse Project <head />.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "bold-reports": {
+    "summary": "Design, embed, schedule and distribute paginated reports in your apps or on one report server. Migrate SSRS and Crystal reports. 30-day free trial.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "fastreport": {
+    "summary": "Fast Reports - create libraries and tools for generating reports and documents. Use the FastReport report generator to create high-quality and fast reports. Create all the doc.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "jasperreports": {
+    "summary": "Enterprise reporting platform for delivering pixel perfect reports. Build custom reports and dashboards in minutes.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "metabase-reports": {
+    "summary": "Metabase grounds every answer in your semantic layer — your metrics and business logic — so you can inspect the query behind it.",
+    "note": "Supports SOC 2 / enterprise security, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "pentaho-reporting": {
+    "summary": "Pentaho is data integration that reaches your data where it is: on-prem, cloud, hybrid, sovereign, or air-gapped. Proven ETL for two decades.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "stimulsoft": {
+    "summary": "Stimulsoft Reports is a embedded SDK library paginated bi & business report engine powered by native PDF core.",
+    "note": "Supports PDF/A archival, PDF/UA tagging. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "telerik-reporting": {
+    "summary": "Extensive .NET reporting tool for ASP.NET Core, Blazor, MVC, Web Forms, Angular, React, WPF, and WinForms.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "windward-studios": {
+    "summary": "Design templates in Word, Excel, and PowerPoint. Fluent generates documents from rules, not generative AI, with your data staying in your environment.",
+    "note": "Supports PDF/A archival, PDF/UA tagging, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "bannerbear": {
+    "summary": "Auto-generate template-based social media videos, ecommerce banners and more with the Bannerbear API, AI agents and no-code integrations.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "placid": {
+    "summary": "Placid lets you generate predictable creatives from dynamic templates via API, agents or nocode solutions ➔ Start your creative automation for free!.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "screenshotone": {
+    "summary": "Capture reliable website screenshots, PDFs, and scrolling videos with one developer-friendly API. Start free with ScreenshotOne.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "urlbox": {
+    "summary": "Urlbox is a managed cloud programmatic image & visual render api powered by Chromium.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "abyssale": {
+    "summary": "Design once, generate every format on brand. Your team, your product and your AI agents get an editor, a spreadsheet, an API and an MCP server. 14-day trial.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "dynapictures": {
+    "summary": "Turn data into personalized images. Design a template once, then create banners, certificates and social visuals via no-code or API. 14-day free trial.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "htmlcsstoimage": {
+    "summary": "Capture website screenshots, render HTML/CSS, or create templated graphics. Use MCP with AI, no-code automation, or the REST API. No browsers needed.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "imgix": {
+    "summary": "Transform, optimize and deliver images and video from the storage you already use. Resize, crop, AI edits and video, rendered on request and served from a global CDN.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "microlink": {
+    "summary": "The web scraping API for AI agents. Any URL, rendered in a real browser, returned as HTML, markdown, screenshots or PDFs over MCP or code. Free API key.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "renderform": {
+    "summary": "Design a template once, then generate on-brand images, PDFs and short videos from your data with no-code tools or a REST API. Start free with 50 credits.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "robolly": {
+    "summary": "Design once and generate millions of personalized images, videos, and PDFs automatically. Robolly is the fastest way to scale visual content.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "satori": {
+    "summary": "Enlightened library to convert HTML and CSS to SVG - vercel/satori.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invoice-ninja": {
+    "summary": "Free invoicing software for freelancers and small businesses. Send invoices and quotes, get paid online, and track time and expenses. Free forever.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "stripe-invoicing": {
+    "summary": "Create and send invoices online in minutes with Stripe. Use our invoicing software to automate payment collection and recover revenue with AI-powered dunning.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "chargebee-invoices": {
+    "summary": "Chargebee is a managed cloud invoice, receipt & e-invoice generator powered by native PDF core.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "crater": {
+    "summary": "Add AI powered invoicing workflows, payments, and working capital tools to your platform with minimal technical lift.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "factur-x": {
+    "summary": "Publication de Factur-X 1.10 / ZUGFeRD 2.6 Version anglaise / english version Factur-X est un standard franco-allemand de facture électronique mixte (PDF pour les utilisateurs.",
+    "note": "Supports PDF/A archival, open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invofox": {
+    "summary": "Turn invoices, payslips, contracts and any document into structured JSON via one API. +99% accuracy with continuous learning. SOC 2, GDPR, ISO 27001.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invoiced": {
+    "summary": "Award-winning, comprehensive AR automation software that's easy to set up, lowers DSO, and gets you paid faster with 45% fewer inquiries.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invoicedeck": {
+    "summary": "Create and send professional PDF invoices in under 60 seconds. No signup required. 6 premium templates, custom branding, and instant download. Trusted by freelancers and small.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invoicehome": {
+    "summary": "Create and send invoices as a PDF attachment using over 100 professional invoice templates. Email invoices directly, get paid by card. Fast & Secure!.",
+    "note": "Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "invoiceplane": {
+    "summary": "InvoicePlane is a free and open source application to manage your quotes, invoices, payments and customers.",
+    "note": "Supports open-source code. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "storecove": {
+    "summary": "You only need one API connection for global e-invoicing. Simply connect, and we do the rest. Schedule a demo to get started.",
+    "note": "Supports PDF/A archival, SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  },
+  "zoho-invoice": {
+    "summary": "Zoho Invoice is a managed cloud invoice, receipt & e-invoice generator powered by native PDF core.",
+    "note": "Supports SOC 2 / enterprise security. Confirm latest commercial terms, overages, and page-size limits on the official pricing page."
+  }
+}

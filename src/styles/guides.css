@@ -1,0 +1,78 @@
+/* Long-form Bilingual Guide Editorial Reading Layout */
+.pk-article {
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 32px;
+}
+
+.pk-article-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pk-article-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  padding-top: 8px;
+  border-top: 1px solid var(--pk-rule);
+}
+
+.pk-article-section p {
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--pk-ink-2);
+}
+
+.pk-case-box {
+  background: var(--pk-tint);
+  border: 1px solid var(--pk-rule);
+  border-radius: var(--pk-radius);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pk-case-box h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--pk-ink);
+}
+
+.pk-case-box ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--pk-ink-2);
+}
+
+.pk-sources {
+  padding-top: 14px;
+  border-top: 1px solid var(--pk-rule-strong);
+}
+
+.pk-sources h2 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.pk-sources ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.pk-sources a {
+  color: var(--pk-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

@@ -1,0 +1,854 @@
+{
+  "pdfcrowd": {
+    "logo": "/media/items/logos/pdfcrowd.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfcrowd.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docraptor": {
+    "logo": "/media/items/logos/docraptor.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/docraptor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "doppio": {
+    "logo": "/media/items/logos/doppio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/doppio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfshift": {
+    "logo": "/media/items/logos/pdfshift.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfshift.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "api2pdf": {
+    "logo": "/media/items/logos/api2pdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/api2pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfbolt": {
+    "logo": "/media/items/logos/pdfbolt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfbolt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfendpoint": {
+    "logo": "/media/items/logos/pdfendpoint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfendpoint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "html2pdf-app": {
+    "logo": "/media/items/logos/html2pdf-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/html2pdf-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "polydoc": {
+    "logo": "/media/items/logos/polydoc.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/polydoc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docamatic": {
+    "logo": "/media/items/logos/docamatic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docamatic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdflayer": {
+    "logo": "/media/items/logos/pdflayer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdflayer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apitemplate": {
+    "logo": "/media/items/logos/apitemplate.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/apitemplate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "craftmypdf": {
+    "logo": "/media/items/logos/craftmypdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/craftmypdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hybiscus": {
+    "logo": "/media/items/logos/hybiscus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hybiscus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docugenerate": {
+    "logo": "/media/items/logos/docugenerate.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docugenerate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bannx": {
+    "logo": "/media/items/logos/bannx.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bannx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdf-api-io": {
+    "logo": "/media/items/logos/pdf-api-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdf-api-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "documint": {
+    "logo": "/media/items/logos/documint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/documint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdf-generator-api": {
+    "logo": "/media/items/logos/pdf-generator-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdf-generator-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfmonkey": {
+    "logo": "/media/items/logos/pdfmonkey.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pdfmonkey.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfnoodle": {
+    "logo": "/media/items/logos/pdfnoodle.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfnoodle.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "templatefox": {
+    "logo": "/media/items/logos/templatefox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/templatefox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hybiscus-templates": {
+    "logo": "/media/items/logos/hybiscus-templates.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hybiscus-templates.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbone": {
+    "logo": "/media/items/logos/carbone.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carbone.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docsautomator": {
+    "logo": "/media/items/logos/docsautomator.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docsautomator.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plumapdf": {
+    "logo": "/media/items/logos/plumapdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plumapdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pritset": {
+    "logo": "/media/items/logos/pritset.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pritset.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailmergeonline": {
+    "logo": "/media/items/logos/mailmergeonline.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailmergeonline.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docmosis": {
+    "logo": "/media/items/logos/docmosis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docmosis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "adobe-pdf-services": {
+    "logo": "/media/items/logos/adobe-pdf-services.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/adobe-pdf-services.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docxtemplater": {
+    "logo": "/media/items/logos/docxtemplater.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docxtemplater.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "conga-composer": {
+    "logo": "/media/items/logos/conga-composer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/conga-composer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "portant": {
+    "logo": "/media/items/logos/portant.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/portant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aspose-pdf": {
+    "logo": "/media/items/logos/aspose-pdf.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/aspose-pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-docgen": {
+    "logo": "/media/items/logos/pandadoc-docgen.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-docgen.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apryse": {
+    "logo": "/media/items/logos/apryse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/apryse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "formstack-documents": {
+    "logo": "/media/items/logos/formstack-documents.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/formstack-documents.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dynamicpdf": {
+    "logo": "/media/items/logos/dynamicpdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dynamicpdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nutrient": {
+    "logo": "/media/items/logos/nutrient.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nutrient.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "princexml": {
+    "logo": "/media/items/logos/princexml.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/princexml.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfreactor": {
+    "logo": "/media/items/logos/pdfreactor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfreactor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "e-iceblue-spire": {
+    "logo": "/media/items/logos/e-iceblue-spire.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/e-iceblue-spire.jpg",
+    "previewSource": "github-og"
+  },
+  "ironpdf": {
+    "logo": "/media/items/logos/ironpdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ironpdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "itext": {
+    "logo": "/media/items/logos/itext.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/itext.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "questpdf": {
+    "logo": "/media/items/logos/questpdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/questpdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hotdocs": {
+    "logo": "/media/items/logos/hotdocs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hotdocs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "antenna-house": {
+    "logo": "/media/items/logos/antenna-house.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/antenna-house.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "athena-pdf": {
+    "logo": "/media/items/logos/athena-pdf.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/athena-pdf.jpg",
+    "previewSource": "github-og"
+  },
+  "gotenberg": {
+    "logo": "/media/items/logos/gotenberg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gotenberg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "foxit-sdk": {
+    "logo": "/media/items/logos/foxit-sdk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/foxit-sdk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "playwright": {
+    "logo": "/media/items/logos/playwright.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/playwright.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "weasyprint": {
+    "logo": "/media/items/logos/weasyprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/weasyprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chromedp": {
+    "logo": "/media/items/logos/chromedp.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/chromedp.jpg",
+    "previewSource": "github-og"
+  },
+  "puppeteer": {
+    "logo": "/media/items/logos/puppeteer.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/puppeteer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "browserless": {
+    "logo": "/media/items/logos/browserless.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/browserless.jpg",
+    "previewSource": "og-image"
+  },
+  "lightpanda": {
+    "logo": "/media/items/logos/lightpanda.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lightpanda.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pagedjs": {
+    "logo": "/media/items/logos/pagedjs.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pagedjs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mupdf": {
+    "logo": "/media/items/logos/mupdf.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mupdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "steel-dev": {
+    "logo": "/media/items/logos/steel-dev.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/steel-dev.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfmake": {
+    "logo": "/media/items/logos/pdfmake.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pdfmake.jpg",
+    "previewSource": "github-og"
+  },
+  "browserbase": {
+    "logo": "/media/items/logos/browserbase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/browserbase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "advicement": {
+    "logo": "/media/items/logos/advicement.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/advicement.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "overleaf": {
+    "logo": "/media/items/logos/overleaf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/overleaf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdf-lib": {
+    "logo": "/media/items/logos/pdf-lib.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdf-lib.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "borb": {
+    "logo": "/media/items/logos/borb.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/borb.jpg",
+    "previewSource": "github-og"
+  },
+  "jspdf": {
+    "logo": "/media/items/logos/jspdf.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/jspdf.jpg",
+    "previewSource": "github-og"
+  },
+  "openhtmltopdf": {
+    "logo": "/media/items/logos/openhtmltopdf.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/openhtmltopdf.jpg",
+    "previewSource": "github-og"
+  },
+  "react-pdf": {
+    "logo": "/media/items/logos/react-pdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/react-pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apache-fop": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/apache-fop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fpdf2": {
+    "logo": "/media/items/logos/fpdf2.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/fpdf2.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "typst": {
+    "logo": "/media/items/logos/typst.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/typst.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandoc": {
+    "logo": "/media/items/logos/pandoc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandoc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docspring": {
+    "logo": "/media/items/logos/docspring.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docspring.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "documenso": {
+    "logo": "/media/items/logos/documenso.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/documenso.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boldsign": {
+    "logo": "/media/items/logos/boldsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boldsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdf-co": {
+    "logo": "/media/items/logos/pdf-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdf-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "anvil": {
+    "logo": "/media/items/logos/anvil.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/anvil.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign": {
+    "logo": "/media/items/logos/dropbox-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fillfaster": {
+    "logo": "/media/items/logos/fillfaster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fillfaster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opensign": {
+    "logo": "/media/items/logos/opensign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opensign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "joyfill": {
+    "logo": "/media/items/logos/joyfill.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/joyfill.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfbox": {
+    "logo": "/media/items/logos/pdfbox.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pdfbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qpdf": {
+    "logo": "/media/items/logos/qpdf.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/qpdf.jpg",
+    "previewSource": "github-og"
+  },
+  "makespdf": {
+    "logo": "/media/items/logos/makespdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/makespdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signwell": {
+    "logo": "/media/items/logos/signwell.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/signwell.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "verapdf": {
+    "logo": "/media/items/logos/verapdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/verapdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdffiller": {
+    "logo": "/media/items/logos/pdffiller.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdffiller.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "callas-pdftoolbox": {
+    "logo": "/media/items/logos/callas-pdftoolbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/callas-pdftoolbox.jpg",
+    "previewSource": "og-image"
+  },
+  "axes4": {
+    "logo": "/media/items/logos/axes4.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/axes4.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdftron-forms": {
+    "logo": "/media/items/logos/pdftron-forms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdftron-forms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "commonlook": {
+    "logo": "/media/items/logos/commonlook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/commonlook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ghostscript": {
+    "logo": "/media/items/logos/ghostscript.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ghostscript.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gdpicture": {
+    "logo": "/media/items/logos/gdpicture.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gdpicture.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onlyoffice-docs": {
+    "logo": "/media/items/logos/onlyoffice-docs.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/onlyoffice-docs.jpg",
+    "previewSource": "github-og"
+  },
+  "pdf-tools": {
+    "logo": "/media/items/logos/pdf-tools.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pdf-tools.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "foxit-pdf-compressor": {
+    "logo": "/media/items/logos/foxit-pdf-compressor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/foxit-pdf-compressor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudconvert": {
+    "logo": "/media/items/logos/cloudconvert.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudconvert.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "convertapi": {
+    "logo": "/media/items/logos/convertapi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/convertapi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aspose-words-cloud": {
+    "logo": "/media/items/logos/aspose-words-cloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aspose-words-cloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ilovepdf-api": {
+    "logo": "/media/items/logos/ilovepdf-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ilovepdf-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gotenberg-libre": {
+    "logo": "/media/items/logos/gotenberg-libre.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gotenberg-libre.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "convertio": {
+    "logo": "/media/items/logos/convertio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/convertio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "muhimbi": {
+    "logo": "/media/items/logos/muhimbi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/muhimbi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "collabora-online": {
+    "logo": "/media/items/logos/collabora-online.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/collabora-online.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smallpdf": {
+    "logo": "/media/items/logos/smallpdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smallpdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nutrient-dws": {
+    "logo": "/media/items/logos/nutrient-dws.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nutrient-dws.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zamzar": {
+    "logo": "/media/items/logos/zamzar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zamzar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jsreport": {
+    "logo": "/media/items/logos/jsreport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jsreport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "activereports": {
+    "logo": "/media/items/logos/activereports.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/activereports.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birt": {
+    "logo": "/media/items/logos/birt.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/birt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bold-reports": {
+    "logo": "/media/items/logos/bold-reports.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bold-reports.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jasperreports": {
+    "logo": "/media/items/logos/jasperreports.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jasperreports.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fastreport": {
+    "logo": "/media/items/logos/fastreport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fastreport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stimulsoft": {
+    "logo": "/media/items/logos/stimulsoft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stimulsoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "metabase-reports": {
+    "logo": "/media/items/logos/metabase-reports.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/metabase-reports.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "windward-studios": {
+    "logo": "/media/items/logos/windward-studios.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/windward-studios.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "telerik-reporting": {
+    "logo": "/media/items/logos/telerik-reporting.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/telerik-reporting.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pentaho-reporting": {
+    "logo": "/media/items/logos/pentaho-reporting.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pentaho-reporting.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bannerbear": {
+    "logo": "/media/items/logos/bannerbear.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bannerbear.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "screenshotone": {
+    "logo": "/media/items/logos/screenshotone.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/screenshotone.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "placid": {
+    "logo": "/media/items/logos/placid.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/placid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "urlbox": {
+    "logo": "/media/items/logos/urlbox.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/urlbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "abyssale": {
+    "logo": "/media/items/logos/abyssale.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/abyssale.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "htmlcsstoimage": {
+    "logo": "/media/items/logos/htmlcsstoimage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/htmlcsstoimage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "satori": {
+    "logo": "/media/items/logos/satori.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/satori.jpg",
+    "previewSource": "github-og"
+  },
+  "dynapictures": {
+    "logo": "/media/items/logos/dynapictures.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dynapictures.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "renderform": {
+    "logo": "/media/items/logos/renderform.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/renderform.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "microlink": {
+    "logo": "/media/items/logos/microlink.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/microlink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "imgix": {
+    "logo": "/media/items/logos/imgix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/imgix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "robolly": {
+    "logo": "/media/items/logos/robolly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/robolly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoice-ninja": {
+    "logo": "/media/items/logos/invoice-ninja.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/invoice-ninja.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-invoicing": {
+    "logo": "/media/items/logos/stripe-invoicing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-invoicing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crater": {
+    "logo": "/media/items/logos/crater.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/crater.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invofox": {
+    "logo": "/media/items/logos/invofox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/invofox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chargebee-invoices": {
+    "logo": "/media/items/logos/chargebee-invoices.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chargebee-invoices.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoicedeck": {
+    "logo": "/media/items/logos/invoicedeck.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/invoicedeck.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoiced": {
+    "logo": "/media/items/logos/invoiced.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/invoiced.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoicehome": {
+    "logo": "/media/items/logos/invoicehome.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/invoicehome.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-invoice": {
+    "logo": "/media/items/logos/zoho-invoice.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zoho-invoice.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoiceplane": {
+    "logo": "/media/items/logos/invoiceplane.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/invoiceplane.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storecove": {
+    "logo": "/media/items/logos/storecove.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/storecove.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "factur-x": {
+    "logo": "/media/items/logos/factur-x.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/factur-x.jpg",
+    "previewSource": "live-screenshot"
+  }
+}
