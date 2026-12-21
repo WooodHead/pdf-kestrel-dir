@@ -194,7 +194,114 @@
 .pk-plan-unit {
   font-size: 13px;
   color: var(--pk-muted);
-  margin-left: 6px;
+}
+
+/* 优惠标签、划线原价、交付清单与无边框全站通年卡横幅 */
+.pk-plan-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pk-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pk-promo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--pk-accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.pk-promo-pill-ink {
+  background: var(--pk-ink);
+}
+
+.pk-price-was {
+  font-family: var(--pk-font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--pk-muted);
+  text-decoration: line-through;
+}
+
+.pk-price-was-inline {
+  font-size: 14px;
+  color: var(--pk-muted);
+  text-decoration: line-through;
+}
+
+.pk-plan-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--pk-ink-2);
+  flex: 1;
+}
+
+.pk-plan-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pk-plan-list svg {
+  color: var(--pk-signal);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.pk-all-access {
+  margin-top: 22px;
+  padding: 24px 28px;
+  border-radius: var(--pk-radius);
+  background: var(--pk-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pk-all-access-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 680px;
+}
+
+.pk-all-access-copy h2 {
+  font-family: var(--pk-font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--pk-ink);
+  margin: 0;
+}
+
+.pk-all-access-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--pk-ink-2);
 }
 
 .pk-plan-action {

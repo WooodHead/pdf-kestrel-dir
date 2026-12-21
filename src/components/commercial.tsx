@@ -8,6 +8,14 @@ import { trackEvent } from '../lib/telemetry'
 import { useStore } from './store'
 import { Icon, SelectWrap } from './ui'
 
+// 与主站目录对齐的常规定价及折后价（Pro: WELCOME25 减 25%；Featured: FOUNDER30 减 30%）
+const PRO_REGULAR_USD = 12
+const PRO_SALE_USD = 9
+const FEATURED_REGULAR_USD = 29
+const FEATURED_SALE_USD = 20.3
+const fmtUsd = (n: number) => (Number.isInteger(n) ? `$${n}` : `$${n.toFixed(2)}`)
+const ALL_ACCESS_URL = `https://windseed.app/pricing?from=${productId}`
+
 function GoogleSignInButton({ secondary = false }: { secondary?: boolean }) {
   const { account, dict } = useStore()
   const startLogin = () => {
@@ -102,10 +110,24 @@ export function PricingPage() {
       <div className="pk-pricing-grid">
         <div className="pk-plan-card">
           <h2>{dict.planFreeTitle}</h2>
-          <div>
+          <div className="pk-price-row">
             <span className="pk-plan-price">{dict.planFreePrice}</span>
           </div>
           <p className="pk-row-summary">{dict.planFreeDesc}</p>
+          <ul className="pk-plan-list">
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? `浏览全部 ${engines.length} 款 PDF 生成引擎与核验报价` : `Browse all ${engines.length} verified PDF generation engines`}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '按月生成量与页数实时测算年度总成本' : 'Live TCO calculator by monthly PDFs & page count'}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '免费下载 10 款引擎 XLSX 样本工作簿' : 'Free 10-engine XLSX sample workbook'}</span>
+            </li>
+          </ul>
           <div className="pk-plan-action">
             <a href="/api/export/xlsx?sample=1" className="pk-btn" style={{ width: '100%' }}>
               <Icon name="file-excel-2-line" size={15} />
@@ -114,13 +136,36 @@ export function PricingPage() {
           </div>
         </div>
 
+        {/* Pro 档：展示原价划线、WELCOME25 自动减 25% 折后价、具体交付物与 14 天退款保障 */}
         <div className="pk-plan-card pk-plan-card-featured">
-          <h2>{dict.planProTitle}</h2>
-          <div>
-            <span className="pk-plan-price">{dict.planProPrice}</span>
+          <div className="pk-plan-head">
+            <h2>{dict.planProTitle}</h2>
+            <span className="pk-promo-pill">WELCOME25 · 25% OFF</span>
+          </div>
+          <div className="pk-price-row">
+            <del className="pk-price-was">{fmtUsd(PRO_REGULAR_USD)}</del>
+            <span className="pk-plan-price">{fmtUsd(PRO_SALE_USD)}</span>
             <span className="pk-plan-unit">{dict.planProUnit}</span>
           </div>
           <p className="pk-row-summary">{dict.planProDesc}</p>
+          <ul className="pk-plan-list">
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? `完整 ${engines.length} 款引擎采购工作簿（含可编辑报价公式）` : `Full ${engines.length}-engine Excel workbook with editable TCO formulas`}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '支持全目录与筛选结果导出 XLSX、CSV、JSON' : 'Full catalog & filtered exports in XLSX, CSV, and JSON'}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '保存多组月度 PDF 用量预算方案随时回载' : 'Save & reload custom PDF volume budget scenarios'}</span>
+            </li>
+            <li>
+              <Icon name="shield-check-line" size={15} />
+              <span>{zh ? '14 天退款保障 · 结账前无需先登录账号' : '14-day refund guarantee · No sign-in needed before checkout'}</span>
+            </li>
+          </ul>
           <div className="pk-plan-action">
             {account.active || account.featuredActive ? (
               <Link to={localizePath('/export', locale)} className="pk-btn pk-btn-primary" style={{ width: '100%' }}>
@@ -129,26 +174,71 @@ export function PricingPage() {
               </Link>
             ) : (
               <button type="button" className="pk-btn pk-btn-primary" style={{ width: '100%' }} disabled={busy} onClick={handlePro}>
-                <span>{dict.planProCta}</span>
+                <span>{zh ? `解锁 Pro 工作簿 · ${fmtUsd(PRO_SALE_USD)}` : `Buy Pro Workbook · ${fmtUsd(PRO_SALE_USD)}`}</span>
               </button>
             )}
           </div>
         </div>
 
+        {/* Featured 档：展示原价划线、FOUNDER30 自动减 30% 折后价、B2B 交付物与退款保障 */}
         <div className="pk-plan-card">
-          <h2>{dict.planFeatTitle}</h2>
-          <div>
-            <span className="pk-plan-price">{dict.planFeatPrice}</span>
+          <div className="pk-plan-head">
+            <h2>{dict.planFeatTitle}</h2>
+            <span className="pk-promo-pill pk-promo-pill-ink">FOUNDER30 · 30% OFF</span>
+          </div>
+          <div className="pk-price-row">
+            <del className="pk-price-was">{fmtUsd(FEATURED_REGULAR_USD)}</del>
+            <span className="pk-plan-price">{fmtUsd(FEATURED_SALE_USD)}</span>
             <span className="pk-plan-unit">{dict.planFeatUnit}</span>
           </div>
           <p className="pk-row-summary">{dict.planFeatDesc}</p>
+          <ul className="pk-plan-list">
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '48 小时内优先人工审核与核验徽章' : '48-hour priority editorial review & verified badge'}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '获批后 30 天标注推广位 + 永久 dofollow 外链' : '30-day labeled Sponsored slot upon approval + dofollow listing'}</span>
+            </li>
+            <li>
+              <Icon name="check-line" size={15} />
+              <span>{zh ? '附赠完整 Pro 工作簿权限（全引擎导出）' : 'Includes full Pro Workbook access for your team'}</span>
+            </li>
+            <li>
+              <Icon name="shield-check-line" size={15} />
+              <span>{zh ? '14 天退款保障 · 未通过审核全额原路退回' : '14-day refund guarantee · Full refund if declined'}</span>
+            </li>
+          </ul>
           <div className="pk-plan-action">
             <Link to={localizePath('/submit', locale)} className="pk-btn pk-btn-ink" style={{ width: '100%' }}>
-              <span>{dict.planFeatCta}</span>
+              <span>{zh ? `申请优先收录 · ${fmtUsd(FEATURED_SALE_USD)}` : `Submit Priority Listing · ${fmtUsd(FEATURED_SALE_USD)}`}</span>
             </Link>
           </div>
         </div>
       </div>
+
+      {/* 无边框浅底 WindSeed 全站通年卡提示区 */}
+      <section className="pk-all-access" aria-label="WindSeed All-Access Membership">
+        <div className="pk-all-access-copy">
+          <span className="pk-promo-pill">WELCOME25 · SAVE 57%</span>
+          <h2>WindSeed All-Access Membership — $6.19/mo</h2>
+          <p>
+            {zh
+              ? '使用 WELCOME25 按年计费（原价 $99/yr · 立省 57% · 解锁价值 $2,548 的 128 款 Pro 产品，包含 PDF Kestrel Pro）。'
+              : 'Billed yearly with WELCOME25 ($99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including PDF Kestrel Pro).'}
+          </p>
+        </div>
+        <a
+          href={ALL_ACCESS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="pk-btn pk-btn-primary"
+        >
+          <span>{zh ? '查看全站通会员' : 'Explore All-Access'}</span>
+          <Icon name="arrow-right-up-line" size={15} />
+        </a>
+      </section>
 
       {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
       {!account.loggedIn && (
@@ -251,10 +341,18 @@ export function ExportPage() {
             </div>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+              <div className="pk-price-row">
+                <span className="pk-promo-pill">WELCOME25 · 25% OFF</span>
+                <del className="pk-price-was-inline">{fmtUsd(PRO_REGULAR_USD)}</del>
+                <strong>{fmtUsd(PRO_SALE_USD)}</strong>
+                <span className="pk-plan-unit">
+                  {zh ? '一次买断 · 14 天退款保障 · 无需先登录' : 'one-time · 14-day refund · no sign-in needed'}
+                </span>
+              </div>
               <p className="pk-status-note">{dict.exportLockedNote}</p>
               <div className="pk-row-actions">
                 <button type="button" className="pk-btn pk-btn-primary" disabled={checkoutBusy} onClick={handlePro}>
-                  <span>{dict.planProCta}</span>
+                  <span>{zh ? `解锁 Pro 工作簿 · ${fmtUsd(PRO_SALE_USD)}` : `Buy Pro Workbook · ${fmtUsd(PRO_SALE_USD)}`}</span>
                 </button>
                 {!account.loggedIn && <GoogleSignInButton secondary />}
               </div>
